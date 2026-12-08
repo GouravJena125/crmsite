@@ -1,0 +1,6 @@
+node_modules/
+.env
+.vercel/
+backend/data/workflow.json
+
+.vercel

@@ -1,0 +1,119 @@
+{
+  "brandTitle": "CRM-Sales",
+  "userRoleLabel": "Salesperson in SAP",
+  "showMaterialGroupFilter": true,
+  "materialGroupFilterLabel": "Material group",
+  "tabs": [
+    {
+      "id": "pipeline",
+      "label": "Pipeline",
+      "icon": "pipeline",
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "tasks",
+      "label": "Tasks",
+      "icon": "tasks",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "customers",
+      "label": "Customers",
+      "icon": "customers",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "reviews",
+      "label": "Reviews",
+      "icon": "eye",
+      "visible": true,
+      "order": 3
+    }
+  ],
+  "kpiCards": {
+    "pipeline": {
+      "revenue": {
+        "visible": true,
+        "label": "Revenue & Volume",
+        "info": "Sum of Invoice Amount In INR over the revenue window, plus tonnes (KG/1000) and kilolitres (L/1000)."
+      },
+      "falling": {
+        "visible": true,
+        "label": "Falling",
+        "info": "Revenue in the latest 3 months is down by at least the configured % vs the 3 months before."
+      },
+      "winback": {
+        "visible": true,
+        "label": "Win back",
+        "info": "Bought a product at least twice before, but no order for it in the configured inactive days."
+      },
+      "crosssell": {
+        "visible": true,
+        "label": "Cross-sell",
+        "info": "Products bought by at least the configured % of peers (same Division + Distribution Channel) that this customer has never bought."
+      },
+      "inprogress": {
+        "visible": true,
+        "label": "In progress",
+        "info": "Companies with at least one open follow-up step logged."
+      }
+    },
+    "customers": {
+      "falling": {
+        "visible": true,
+        "label": "Falling",
+        "info": "Revenue in the latest 3 months is down by at least the configured % vs the 3 months before."
+      },
+      "winback": {
+        "visible": true,
+        "label": "Win back",
+        "info": "Bought a product at least twice before, but no order for it in the configured inactive days."
+      },
+      "crosssell": {
+        "visible": true,
+        "label": "Cross-sell",
+        "info": "Products bought by at least the configured % of peers (same Division + Distribution Channel) that this customer has never bought."
+      },
+      "mix": {
+        "visible": true,
+        "label": "Product Mix",
+        "info": "Buys more than one material group, or a secondary group (SFG- Powder, Services)."
+      },
+      "newly": {
+        "visible": true,
+        "label": "Newly active",
+        "info": "First ever invoice falls within the configured number of days of the latest invoice date."
+      },
+      "lost": {
+        "visible": true,
+        "label": "Lost",
+        "info": "Marked lost manually, or no invoice for the configured inactive days."
+      }
+    }
+  },
+  "thresholds": {
+    "excludeCancelledInvoices": true,
+    "validBillingTypes": [
+      "F2"
+    ],
+    "fallingDropPercent": 30,
+    "winBackInactiveDays": 60,
+    "lostInactiveDays": 120,
+    "newAccountDays": 60,
+    "peerMinAdoptionPercent": 25,
+    "revenueWindowMonths": 12,
+    "minPeers": 3,
+    "secondaryGroups": [
+      "SFG- Powder",
+      "Services"
+    ]
+  },
+  "theme": {
+    "sidebarBg": "#0d0d0f",
+    "accentBlue": "#1d4ed8",
+    "badgeAmber": "#eab308"
+  }
+}
